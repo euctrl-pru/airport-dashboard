@@ -16,3 +16,9 @@
     Cache-Control = "no-cache, max-age=0"
     Expires = "0"
     Pragma = "no-cache"
+
+[[redirects]]
+  from = "https://aiu-airport-dashboard.netlify.app/"
+  to = "https://ansperformance.eu/dashboard/stakeholder/airport/"
+  status = 301
+  force = true
