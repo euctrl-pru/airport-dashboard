@@ -23,8 +23,4 @@
   status = 301
   force = true
 
-[[redirects]]
-  from = "/*"
-  to = "https://ansperformance.eu/dashboard/stakeholder/airport/airport_dashboard"
-  status = 301
-  force = true
+
